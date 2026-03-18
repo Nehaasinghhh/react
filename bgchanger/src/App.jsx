@@ -61,7 +61,7 @@ justify-center botttom-12 inset-x-0 px-2 ">
   className="outline-none px-4 py-1 rounded-full text-white shadow lg:" 
   style={{backgroundColor : "orange"}}
    > Orange </button>
-  </div>
+  </div> 
 
 
   <div className="flex flex-wrap justify-center gap-3 shadow lg: bg-white
